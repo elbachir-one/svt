@@ -112,6 +112,12 @@ echo
 yay -Sc --noconfirm
 
 echo
+wget https://raw.githubusercontent.com/elbachir-one/svt/configfiles/refs/heads/main/archBach_aliases.txt
+mv archBach_aliases "$HOME/.bach_aliases"
+
+wget https://raw.githubusercontent.com/elbachir-one/svt/configfiles/refs/heads/main/arch_cleanup.sh
+chmod +x arch_cleanup.sh && mkdir -p "$HOME/.local/bin" && mv arch_cleanup.sh "$HOME/.local/bin/cleanup"
+
 tee ~/.bash_aliases > /dev/null <<EOF
 alias q='yay -Ss'
 alias qq='yay -Qs'

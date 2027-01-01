@@ -1,0 +1,7 @@
+alias q='yay -Ss'
+alias qq='yay -Qs'
+alias u='yay -Syu --noconfirm && sudo mkinitcpio -P && yay -Sc --noconfirm'
+alias i='yay -S --noconfirm'
+alias c='cleanup'
+alias d='yay -Rns && yay -Sc --noconfirm'
+alias mk='sudo mkinitcpio -P'
