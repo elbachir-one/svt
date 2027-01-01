@@ -112,21 +112,11 @@ echo
 yay -Sc --noconfirm
 
 echo
-wget https://raw.githubusercontent.com/elbachir-one/svt/configfiles/refs/heads/main/archBach_aliases.txt
-mv archBach_aliases "$HOME/.bach_aliases"
+wget https://raw.githubusercontent.com/elbachir-one/svt/refs/heads/main/configfiles/archBash_aliases.txt
+mv archBash_aliases "$HOME/.bash_aliases"
 
-wget https://raw.githubusercontent.com/elbachir-one/svt/configfiles/refs/heads/main/arch_cleanup.sh
+wget https://raw.githubusercontent.com/elbachir-one/svt/refs/heads/main/configfiles/arch_cleanup.sh
 chmod +x arch_cleanup.sh && mkdir -p "$HOME/.local/bin" && mv arch_cleanup.sh "$HOME/.local/bin/cleanup"
-
-tee ~/.bash_aliases > /dev/null <<EOF
-alias q='yay -Ss'
-alias qq='yay -Qs'
-alias u='yay -Syu --noconfirm && sudo mkinitcpio -P && yay -Sc --noconfirm'
-alias i='yay -S --noconfirm'
-alias c='yay -Sc --noconfirm && yes | sudo paccache -rk1 && yay -Rns $(yay -Qtdq)'
-alias d='yay -Rns && yay -Sc --noconfirm'
-alias mk='sudo mkinitcpio -P'
-EOF
 
 ##
 #=============== VOID ===============#
